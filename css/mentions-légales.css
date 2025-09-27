@@ -1,0 +1,26 @@
+ @media (max-width: 768px) {
+  
+.brix---text-200-bold-2{
+  font-size: 13px;
+}
+  .brix---dropdown-wrapper.langue.w-dropdown {
+    position: relative;
+  }
+
+  .brix---dropdown-wrapper.langue.w-dropdown .brix---dropdown-card-wrapper {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    z-index: 9999;
+    background-color: white;
+    border-radius: 8px;
+    padding: 10px 15px;
+    min-width: 160px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  }
+
+  .brix---dropdown-wrapper.langue.w-dropdown .brix---dropdown-card-wrapper {
+    left: -55px !important;
+  }
+
+}

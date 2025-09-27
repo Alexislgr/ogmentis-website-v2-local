@@ -1,0 +1,2 @@
+docker build -t ogmentis-site-v2 .
+docker run -d --name ogmentis-site-v2 -p 8099:80 ogmentis-site-v2

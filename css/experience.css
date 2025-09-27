@@ -1,0 +1,24 @@
+
+
+@media screen and (max-width: 767px) {
+
+    .brix---container-default-3{
+        text-align: center;
+    }
+
+    .brix---heading-h2-size-11{
+        font-size: 110%;
+    }
+
+    .brix---heading-h2-size-10{
+        text-align: center;
+    }
+
+    .brix---paragraph-default-14{
+        text-align: center;
+    }
+
+    .brix---cta-card{
+        text-align: center;
+    }
+}
